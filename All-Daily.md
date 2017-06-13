@@ -100,18 +100,19 @@ One of the major challenges with MongoDB will be querying information. Since Mon
 3. What might be some of the collections in the database for this project?
 
 A few of the collections for this project could be for "authors", "news articles", or "websites"
-
 ***
 
 
 Ryan Miu
 
-Hey guys, sorry its late but I am sending in my responses as well.
 -->Describe what type of database Mongo is and how it differs from databases like MySQL or Oracle
 The Mongo database defers from databases such as MySQL primarily in terms of storage.  While more classical databases are designed as Relational DBMS's, Mongo is a document-oriented-database.   This means that some RDBMS's (like MySQL) organize data in tables.  The MongoDB, rather than using tables to store data, utilizes a BSON (or Binary JSON) storage method.  The benifit to MongoDB's method is that the documents they save do not have pre-set requirements.  documents within the same collection need not have all of the same fields within them, and can be of varying size.  MySQL requires that tables have predefined fields.  While it is still possible to add fields in MySQL, the dynamic method that MongoDB uses is much simpler to implement.
+
 -->Why do you think MongoDB could be a strong choice for this project? If you have experience with other database types, why might they be better or worse than MongoDB?
 MongoDB would be an effective tool for the fakenews project because it allows for differing fields and sizes in documents.  This is vital for the project as, when beginning to analyze a new document, it is somewhat unkown as to how much (and what kind of) information will need to be stored.  The Mongo database is also great at scaling up, and as larger/more documents are analyzed, more resource might need to be provided.
+
 -->What risks/challenges, if any, do you have to consider with a database like MongoDB which you may not have to consider with a database like MySQL? Why?
 One of the challenges with MongoDB is its default warning level.  Automatically set to the lowest level, MongoDB will not inform the user of basic flags such as duplicate ID's or documents.  There is also more online support for databases that have been around for a while, such as MySQL.  It is possible that during development there might be an issue with the DBMS itself.  Finally, MongoDB does not support Joining or transactions between files, while MySQL does.  Should this functionality be needed, it must be either found online or developed by the team.
+
 -->What might be some of the collections in the database for this project?
 A collection that could prove useful would be tracking authors.  As more documents by the same author are processed, the ability to identify said author would increase.  It might also become possible to develop a history of the author's topics or publication sites, and then attempt to predict what, where, or when of the author's next publication.  There could also be collections for stored words or phrases that need to be flagged by the program when processing a document, as well as collections of documents that are known to be fake or real news.
